@@ -1,4 +1,4 @@
-# iPad as a Second Screen on CachyOS / Hyprland
+# iPad as a Second Screen on Hyprland
 
 Turn an old iPad running **iOS 9.3.5** into an extra monitor for a Linux PC, using a Hyprland headless output and [WayVNC](https://github.com/any1/wayvnc). Connect over your local network or over a USB cable.
 
